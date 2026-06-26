@@ -1,0 +1,6 @@
+{
+  "name": "Fraud & Spam Shield",
+  "description": "Advanced real-time scanning shield to identify fraud, spam, and phishing attempts, combined with an encrypted AES-256 secure password and data vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
